@@ -1,4 +1,4 @@
-<!-- GitAds-Verify: REPLACE_WITH_GITADS_CODE -->
+<!-- GitAds-Verify: N92P1U5QSENLR27E8QLBBCAMZ6Z5LFAL -->
 
 # Spring Boot Advanced Roadmap (2026)
 
